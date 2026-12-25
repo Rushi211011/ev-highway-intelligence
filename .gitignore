@@ -1,0 +1,64 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache and testing
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Generated datasets
+data/raw/
+data/processed/
+dashboards/**/*.csv
+dashboards/**/*.json
+dashboards/**/*.hyper
+dashboards/**/*.tde
+
+# Tableau workbooks pending data review
+*.twb
+*.twbx
+*.twbr
+
+# Database backups
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+
+# Application logs
+logs/
+*.log
+
+# Backup files
+*.bak
+*.backup
+*.bak.*
+*.backup.*
+*.bak_*
+*.pre_*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/dashboards/route_elevation_profile.png

@@ -1,0 +1,44 @@
+{
+  "compact_ev": {
+    "vehicle_name": "Compact EV",
+    "battery_capacity_kwh": 30,
+    "vehicle_mass_kg": 1400,
+    "base_consumption_kwh_per_km": 0.13,
+    "drivetrain_efficiency": 0.88,
+    "regenerative_efficiency": 0.6,
+    "auxiliary_power_kw": 1.0,
+    "minimum_soc_percent": 10,
+    "max_charging_power_kw": 30,
+    "compatible_connectors": [
+      "IEC62196Type2CCS"
+    ]
+  },
+  "standard_ev": {
+    "vehicle_name": "Standard EV",
+    "battery_capacity_kwh": 45,
+    "vehicle_mass_kg": 1700,
+    "base_consumption_kwh_per_km": 0.16,
+    "drivetrain_efficiency": 0.9,
+    "regenerative_efficiency": 0.65,
+    "auxiliary_power_kw": 1.2,
+    "minimum_soc_percent": 10,
+    "max_charging_power_kw": 50,
+    "compatible_connectors": [
+      "IEC62196Type2CCS"
+    ]
+  },
+  "long_range_ev": {
+    "vehicle_name": "Long Range EV",
+    "battery_capacity_kwh": 75,
+    "vehicle_mass_kg": 2100,
+    "base_consumption_kwh_per_km": 0.19,
+    "drivetrain_efficiency": 0.92,
+    "regenerative_efficiency": 0.7,
+    "auxiliary_power_kw": 1.5,
+    "minimum_soc_percent": 10,
+    "max_charging_power_kw": 120,
+    "compatible_connectors": [
+      "IEC62196Type2CCS"
+    ]
+  }
+}
